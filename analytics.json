@@ -17,11 +17,11 @@
       "sum_count": 168
     },
     "clones": {
-      "last_count": 4,
-      "last_uniques": 4,
+      "last_count": 2,
+      "last_uniques": 2,
       "max_count": 49,
       "max_uniques": 32,
-      "sum_count": 1560
+      "sum_count": 1558
     }
   },
   "last_30d": {
@@ -36,11 +36,11 @@
       "sum_count": 28
     },
     "clones": {
-      "last_count": 4,
-      "last_uniques": 4,
+      "last_count": 2,
+      "last_uniques": 2,
       "max_count": 8,
       "max_uniques": 8,
-      "sum_count": 180
+      "sum_count": 178
     }
   },
   "last_7d": {
@@ -55,11 +55,11 @@
       "sum_count": 8
     },
     "clones": {
-      "last_count": 4,
-      "last_uniques": 4,
+      "last_count": 2,
+      "last_uniques": 2,
       "max_count": 6,
       "max_uniques": 6,
-      "sum_count": 34
+      "sum_count": 32
     }
   },
   "trend": [
@@ -721,7 +721,7 @@
     {
       "date": "2026-12-21",
       "views_uniques": 1,
-      "clones_uniques": 4
+      "clones_uniques": 2
     }
   ]
 }
